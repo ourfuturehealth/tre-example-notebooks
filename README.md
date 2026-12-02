@@ -1,18 +1,6 @@
 # Our Future Health Example TRE Notebooks
 
-
-This public repository contains example code scripts in the form of interactive Python notebooks (`.ipynb`) to help Our Future Health Trusted Research Environment (TRE) users get started with the resource.
-
-## Folders
-- `Python Notebooks` 
-	- `OFHP1_Phenotype_Prep_for_GWAS_Python.ipynb` - Example script for Python users preparing phenotypic data for a case/control GWAS within the TRE resource 
-- `R Notebooks`
-	- `OFHR1_Data_Extraction_R.ipynb` - Example script for R users on extracting Our Future Health data for use in downstream analyses within the TRE resource
-	- `OFHR2_Epidemiological_Analysis_Workflow_R.ipynb` - Example script for an end-to-end analytical workflow within the Our Future Health TRE using R
-- `Bash Notebooks` 
-	- `OFHB1_Phenotype_Prep_for_GWAS_Bash.ipynb` - Example script for Bash users preparing phenotypic data for a case/control GWAS within the TRE resource, and a generalizable approach to using swiss-army-knife for bioinformatics tasks
-
-Each script contains example code, as well as accompanying information in the form of markdown text and comments. All files can be freely downloaded for usage within the Our Future Health TRE.
+Please note that this repository is no longer actively managed. Up-to-date example notebooks are now made available from within the [Our Future Health TRE](https://ourfuturehealth.dnanexus.com/login). To access example notebooks, login to the TRE and select the "Resources" tab at the top of the Projects page.
 
 ## Wider information
 For more information on how to work within the Our Future Health TRE please refer to:
